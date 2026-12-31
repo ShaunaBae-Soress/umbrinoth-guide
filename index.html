@@ -50,7 +50,7 @@ button:hover{border-color:var(--fel)}:focus-visible{outline:3px solid var(--fel)
 
 <div class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="t-plan" data-t="plan" aria-controls="p-plan" aria-selected="false" tabindex="-1"><i class="lg">Raid plan</i><i class="sm">Plan</i></button><button role="tab" id="t-timers" data-t="timers" aria-controls="p-timers" aria-selected="false" tabindex="-1">Timers</button><button role="tab" id="t-consumables" data-t="consumables" aria-controls="p-consumables" aria-selected="false" tabindex="-1">Consumables</button><button role="tab" id="t-jobs" data-t="jobs" aria-controls="p-jobs" aria-selected="false" tabindex="-1">Jobs</button><button role="tab" id="t-wipes" data-t="wipes" aria-controls="p-wipes" aria-selected="false" tabindex="-1"><i class="lg">What can wipe us</i><i class="sm">Wipes</i></button></div>
 <main id="main">
-<header class="top"><h1>Umbrinoth raid plan</h1><p>Draft 13. Barrow Deeps, 10 players, berserk at 8:34</p></header>
+<header class="top"><h1>Umbrinoth raid plan</h1><p>Draft 14. Barrow Deeps, 10 players, berserk at 8:34</p></header>
 <div role="tabpanel" id="p-plan" aria-labelledby="t-plan">
 <section class="stage" aria-label="3D walkthrough of the fight">
   <div id="view"><div id="fail">Loading the 3D arena…</div><p id="cap"></p></div>
@@ -111,7 +111,7 @@ button:hover{border-color:var(--fel)}:focus-visible{outline:3px solid var(--fel)
 <p style="margin-top:26px"><b>The rule.</b> We bring the best one. A cheaper item only wins when it saves about 50 gold for something like 0.1%, and nothing on these lists comes close to that.</p>
 <p><b>Logs.</b> Flasks, elixirs and buffs are counted in 31 Umbrinoth kills opened one at a time, 308 players. Mana potions, runes, Thistle Tea and explosives are casts, counted in nine of the ten fastest kills, 90 players. That is why their totals are smaller. Stones come from the gear pages of 21 kills, 19 Fury Warriors and 17 rogues. Oils and poisons were not counted, and the logs only say “Well Fed” for food.</p>
 <p><b>Sim.</b> How much damage you gain from the item when you already have everything else. Run in WoWSims for this page: one demon boss, 7:40 long, 4,000 fights per item. Rows marked * and the threat numbers are SwingTimer’s public 2-minute sims. “est.” is scaled from Juju Might. WoWSims cannot rate healing, so healer rows have no number, and survival items have none by nature.</p>
-<p>Prices: Alliance auction house, EU PvP, lowest buyout each, 29 December, 12:00 (Bulgarian time). EZ-Thro Mana Bomb is from 27 December. <a href="https://umbralmarket.com/forever">Data by Umbral Market</a>. Sims: <a href="https://swingtimer.com/wow-forever/consumables/">SwingTimer</a>, <a href="https://mythicsim.com/wow-forever/consumables">MythicSim</a>. Stacking rules: <a href="https://github.com/wowsims/forever">WoWSims Forever</a>.</p></section>
+<p>Prices: Alliance auction house, EU PvP, lowest buyout each, <span id="pw">31 December, 14:00 (Bulgarian time)</span>. EZ-Thro Mana Bomb is from 27 December. <a href="https://umbralmarket.com/forever">Data by Umbral Market</a>. Sims: <a href="https://swingtimer.com/wow-forever/consumables/">SwingTimer</a>, <a href="https://mythicsim.com/wow-forever/consumables">MythicSim</a>. Stacking rules: <a href="https://github.com/wowsims/forever">WoWSims Forever</a>.</p></section>
 </div>
 <div role="tabpanel" id="p-jobs" aria-labelledby="t-jobs">
 <section class="band"><h2>The short version</h2>
@@ -325,15 +325,15 @@ addEventListener('keydown',e=>{if(/SELECT|INPUT/.test(e.target.tagName)||$('p-pl
 
 
 // ---------- consumables. Alliance prices in silver
-{const PR={trol:['Troll’s Blood Elixir',4.93],fpow:['Elixir of Fire Power',3.7],agg:['Flask of Natural Aggression',4645.98],wis:['Flask of Distilled Wisdom',1624.9],sup:['Flask of Supreme Power',1635.41],tit:['Flask of the Titans',1527.8],chr:['Flask of Chromatic Resistance',929.6],prec:['Flask of Natural Precision',3631.98],
-ds:['Potion of Demon Slaying',85.61],mon:['Elixir of the Mongoose',48.2],gagi:['Elixir of Greater Agility',19.69],owl:['Elixir of the Owl',140.49],
-mana:['Major Mana Potion',106],smana:['Superior Mana Potion',38.55],rune:['Dark Rune',256.98],frz:['Major Frenzy Potion',92.9],rage:['Mighty Rage Potion',87.99],sb:['Major Spellblasting Potion',101.5],ssb:['Superior Spellblasting Potion',50.02],
-might:['Juju Might','x'],power:['Juju Power','x'],ember:['Juju Ember','x'],gstr:['Elixir of Greater Strength',60],fire:['Winterfall Firewater',135],scor:['Ground Scorpok Assay','x'],roid:['R.O.I.D.S.','x'],cort:['Cerebral Cortex Compound','x'],
-flank:['Flank au Poivre',13.95],squid:['Grilled Squid',2.82],dump:['Smoked Desert Dumplings',37.93],brus:['Bear Bruscitti',22],lob:['Lobster Stew',8.49],tea:["Sage's Tea",10.86],clam:['Clam Linguine',8.34],salm:['Baked Salmon',9.98],
-fort:['Elixir of Greater Fortitude',43.7],phal:['Elixir of the Phalanx',69.5],mb:['Greater Mageblood Elixir',77.84],cler:["Greater Cleric's Elixir",40],ga:['Greater Arcane Elixir',98.75],ae:['Arcane Elixir',37.66],shp:['Elixir of Shadow Power',52.75],nat:['Elixir of Nature Power',82],holy:['Elixir of Holy Power',39.9],
-rum:['Rumsey Rum Black Label',42.34],kreeg:["Kreeg's Stout Beatdown",'v'],moil:['Lesser Mana Oil',31],woil:['Wizard Oil',125.98],soil:['Shadow Oil',26.1],ess:['Elemental Sharpening Stone',500.98],dss:['Dense Sharpening Stone',10.56],pois:['Deadly and Instant Poison','c'],spst:['Major Spellstone','c'],
-stone:['Greater Stoneshield Potion',29.84],fpp:['Greater Fire Protection Potion',66.68],arth:['Gift of Arthas',47.99],lung:['Lung Juice Cocktail','x'],gum:['Gizzard Gum','x'],guile:['Juju Guile','x'],gint:['Elixir of Greater Intellect',34.99],gspi:['Elixir of Greater Spirit',48.99],chili:['Dragonbreath Chili',82.69],thist:['Thistle Tea',4.5],
-sap:['Goblin Sapper Charge',49.99],dense:['Dense Dynamite',28.68],saft:['SAF-T Clever Dynamite',179.99],ez:['Ez-Thro Dynamite II',18],arc:['Arcane Bomb',995.79],mbomb:['EZ-Thro Mana Bomb',2800]};
+{const PR={trol:['Troll’s Blood Elixir',4.42],fpow:['Elixir of Fire Power',4.95],agg:['Flask of Natural Aggression',4598.97],wis:['Flask of Distilled Wisdom',1599.92],sup:['Flask of Supreme Power',1524.65],tit:['Flask of the Titans',1510.8],chr:['Flask of Chromatic Resistance',999.89],prec:['Flask of Natural Precision',3499.98],
+ds:['Potion of Demon Slaying',70],mon:['Elixir of the Mongoose',49.73],gagi:['Elixir of Greater Agility',19.4],owl:['Elixir of the Owl',139],
+mana:['Major Mana Potion',103.93],smana:['Superior Mana Potion',38.3],rune:['Dark Rune',255.59],frz:['Major Frenzy Potion',95.33],rage:['Mighty Rage Potion',90],sb:['Major Spellblasting Potion',103.14],ssb:['Superior Spellblasting Potion',49.95],
+might:['Juju Might','x'],power:['Juju Power','x'],ember:['Juju Ember','x'],gstr:['Elixir of Greater Strength',58.8],fire:['Winterfall Firewater',140.3],scor:['Ground Scorpok Assay','x'],roid:['R.O.I.D.S.','x'],cort:['Cerebral Cortex Compound','x'],
+flank:['Flank au Poivre',11.97],squid:['Grilled Squid',3],dump:['Smoked Desert Dumplings',38],brus:['Bear Bruscitti',21],lob:['Lobster Stew',9.67],tea:["Sage's Tea",12.02],clam:['Clam Linguine',8.42],salm:['Baked Salmon',9],
+fort:['Elixir of Greater Fortitude',38.86],phal:['Elixir of the Phalanx',64.84],mb:['Greater Mageblood Elixir',72.9],cler:["Greater Cleric's Elixir",35.99],ga:['Greater Arcane Elixir',97.5],ae:['Arcane Elixir',35.3],shp:['Elixir of Shadow Power',50],nat:['Elixir of Nature Power',70.34],holy:['Elixir of Holy Power',40.99],
+rum:['Rumsey Rum Black Label',44],kreeg:["Kreeg's Stout Beatdown",'v'],moil:['Lesser Mana Oil',30],woil:['Wizard Oil',124.55],soil:['Shadow Oil',23.24],ess:['Elemental Sharpening Stone',498.99],dss:['Dense Sharpening Stone',9.8],pois:['Deadly and Instant Poison','c'],spst:['Major Spellstone','c'],
+stone:['Greater Stoneshield Potion',24.89],fpp:['Greater Fire Protection Potion',66.99],arth:['Gift of Arthas',45.3],lung:['Lung Juice Cocktail','x'],gum:['Gizzard Gum','x'],guile:['Juju Guile','x'],gint:['Elixir of Greater Intellect',30.5],gspi:['Elixir of Greater Spirit',44.32],chili:['Dragonbreath Chili',88.5],thist:['Thistle Tea',5.44],
+sap:['Goblin Sapper Charge',56.28],dense:['Dense Dynamite',28.21],saft:['SAF-T Clever Dynamite',142.57],ez:['Ez-Thro Dynamite II',17.8],arc:['Arcane Bomb',898.95],mbomb:['EZ-Thro Mana Bomb',2800]};
 const NS='not listed',U='';
 // tier, item, how many for one pull, what it does and why, logs, sim, stand-in item, note on it
 const ember=['m','ember',1,'<b style="font-size:inherit">The guild provides this.</b> +15 fire resistance for 10 minutes. Rain of Chaos is half of all damage taken. All ten players in the 7:57 kill had it.',U,U];
@@ -417,7 +417,11 @@ const draw=()=>{const c=K[cl],bm=BOOM(en),must=c.r.filter(r=>r[0]==='m'||r[0]===
  try{localStorage.setItem('umb-kit',JSON.stringify({cl,en}))}catch(e){}};
 $('cls').innerHTML=Object.entries(K).map(([k,c])=>`<button data-v="${k}" style="--c:${c.c}">${c.n}</button>`).join('');
 $('cls').onclick=e=>{const b=e.target.closest('button');if(b){cl=b.dataset.v;draw();if(JX[cl]&&jc!==cl)jobs(cl)}};$('eng').onclick=e=>{const b=e.target.closest('button');if(b){en=+b.dataset.v;draw()}};
-$('legend').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&K[b.dataset.u]){cl=b.dataset.u;draw();if(JX[cl])jobs(cl)}});draw()}
+$('legend').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&K[b.dataset.u]){cl=b.dataset.u;draw();if(JX[cl])jobs(cl)}});draw();
+// live prices: at most 50 items per call; if it cannot load, the prices written above stay
+const ID={agg:274274,wis:13511,sup:13512,tit:13510,chr:13513,prec:274275,ds:9224,mon:13452,gagi:9187,owl:250337,mana:13444,smana:13443,rune:20520,frz:250943,rage:13442,sb:250937,ssb:250936,gstr:9206,fire:12820,flank:250069,squid:13928,dump:20452,brus:250070,lob:13933,tea:249870,clam:250081,salm:13935,fort:250335,phal:250329,mb:250341,cler:250333,ga:13454,ae:9155,shp:9264,nat:250343,holy:21546,rum:21151,moil:20747,woil:20750,soil:3824,ess:18262,dss:12404,stone:13455,fpp:13457,arth:9088,gint:9179,gspi:250347,chili:12217,thist:7676,sap:10646,dense:18641,saft:260814,ez:18588,arc:16040,trol:3826,fpow:6373},all=Object.entries(ID),live=l=>fetch('https://umbralmarket.com/forever/data/prices.csv?region=eu&realm=pvp&unit=copper&ids='+l.map(x=>x[1]).join()).then(r=>r.ok?r.text():Promise.reject());
+Promise.all([live(all.slice(0,40)),live(all.slice(40))]).then(t=>{const g={};let when='';t.forEach(x=>x.trim().split('\n').slice(1).forEach(l=>{const c=l.split(',');g[c[0]]=+c[4];if(c[9]>when)when=c[9]}));
+ let n=0;all.forEach(([k,i])=>{if(g[i]>0){PR[k][1]=g[i]/100;n++}});if(!n)return;draw();const d=new Date(when.replace(' ','T')+'Z');$('pw').textContent=isNaN(d)?'live':'live, '+d.toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' (your time)'}).catch(()=>{})}
 
 // 3D
 try{
